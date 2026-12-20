@@ -1,0 +1,25 @@
+{
+  "name": "Extra English Unit 2 — Study Hub",
+  "short_name": "Eng Unit 2",
+  "description": "คู่มือและแบบทดสอบ Word Families, A/The number of, MI vs. SD และ because/so/therefore",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FAF3E8",
+  "theme_color": "#F3E4D0",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Extra English — Vocabulary, MI/SD &amp; Connectors (Lesson)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&family=Noto+Sans+Thai:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    /* WaveDrop2 — Warm Earthy 3D Claymorphism & Bento Design System */
+    :root {
+      --bg-sky: #FAF3E8;
+      --bg-sand-light: #F3E4D0;
+      --bg-sand-mid: #E7D0B5;
+      --bg-sand-deep: #D9BC9B;
+      --clay-cream: #F6EFE3;
+      --clay-cream-deep: #EDE2D1;
+      --clay-recessed: #EAE0CF;
+      --clay-sage: #97A479;
+      --clay-sage-light: #AEBA91;
+      --clay-sage-deep: #5E7042;
+      --clay-terracotta: #E39464;
+      --clay-terracotta-light: #F0AE84;
+      --clay-terracotta-deep: #C57546;
+      --clay-honey: #E8B268;
+      --clay-honey-light: #F2C786;
+      --clay-honey-deep: #B87D2F;
+      --clay-rose: #D97668;
+      --clay-rose-deep: #B95B4E;
+      --text-main: #594737;
+      --text-secondary: #7B6856;
+      --text-on-color: #FAF4EB;
+      --border: rgba(145, 115, 84, 0.25);
+      --shadow-clay-card: 0 14px 30px rgba(122, 94, 66, 0.14), 0 4px 10px rgba(122, 94, 66, 0.08), inset 3px 3px 7px rgba(255, 253, 248, 0.9), inset -4px -5px 10px rgba(145, 115, 84, 0.14);
+      --shadow-clay-tile: 0 10px 20px rgba(118, 90, 62, 0.2), 0 3px 6px rgba(118, 90, 62, 0.12), inset 3px 3px 6px rgba(255, 252, 245, 0.55), inset -4px -5px 8px rgba(95, 70, 46, 0.22);
+      --shadow-clay-cream-tile: 0 8px 18px rgba(118, 90, 62, 0.14), 0 3px 6px rgba(118, 90, 62, 0.09), inset 3px 3px 7px rgba(255, 253, 248, 0.95), inset -4px -5px 9px rgba(145, 115, 84, 0.15);
+      --shadow-clay-recessed: inset 3px 3px 7px rgba(135, 108, 80, 0.18), inset -3px -3px 6px rgba(255, 252, 246, 0.85);
+      --font-main: 'Nunito', 'Noto Sans Thai', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: var(--font-main);
+      background: linear-gradient(168deg, var(--bg-sky) 0%, var(--bg-sand-light) 44%, var(--bg-sand-mid) 78%, var(--bg-sand-deep) 100%);
+      background-attachment: fixed;
+      color: var(--text-main);
+      line-height: 1.65;
+      padding: 1.5rem 1rem 3.5rem;
+      min-height: 100vh;
+    }
+
+    .scenic-backdrop { position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
+    .scenic-sun { position: absolute; top: -45px; right: 6%; width: 240px; height: 240px; border-radius: 50%; background: radial-gradient(circle at 38% 35%, #FCE0BE 0%, #F4C394 55%, rgba(244, 195, 148, 0) 78%); opacity: 0.9; }
+    .scenic-dune { position: absolute; border-radius: 50%; }
+    .dune-far { width: 120vw; height: 460px; left: -15vw; bottom: 14%; background: linear-gradient(180deg, #F4E6D3 0%, #E7D0B5 100%); opacity: 0.72; }
+    .dune-mid { width: 110vw; height: 390px; right: -18vw; bottom: -6%; background: linear-gradient(180deg, #EFE0CA 0%, #DEC3A2 100%); opacity: 0.85; }
+    .dune-near { width: 95vw; height: 280px; left: -12vw; bottom: -110px; background: linear-gradient(180deg, #F5E8D6 0%, #E2C7A8 100%); }
+    .scenic-leaves { position: absolute; filter: drop-shadow(0 8px 14px rgba(102, 85, 62, 0.16)); }
+    .leaves-top-left { top: -18px; left: -24px; width: 210px; height: 210px; }
+    .leaves-bottom-left { bottom: 24px; left: -26px; width: 230px; height: 230px; }
+
+    .container { position: relative; z-index: 1; max-width: 1020px; margin: 0 auto; }
+
+    .top-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1rem; }
+    .pill-btn {
+      display: inline-flex; align-items: center; gap: 0.45rem; text-decoration: none;
+      color: var(--text-main); background: linear-gradient(155deg, #FAF4EA 0%, var(--clay-cream) 60%, var(--clay-cream-deep) 100%);
+      padding: 0.52rem 1.1rem; border-radius: 9999px; border: none; font-family: inherit;
+      font-size: 0.88rem; font-weight: 800; box-shadow: var(--shadow-clay-cream-tile); cursor: pointer;
+    }
+    .pill-btn.primary {
+      background: linear-gradient(145deg, var(--clay-terracotta-light), var(--clay-terracotta) 55%, var(--clay-terracotta-deep));
+      color: var(--text-on-color); box-shadow: var(--shadow-clay-tile);
+    }
+
+    header {
+      text-align: center; padding: 1.85rem 1.5rem; margin-bottom: 1.65rem;
+      background: linear-gradient(155deg, #FAF4EA 0%, var(--clay-cream) 52%, var(--clay-cream-deep) 100%);
+      border-radius: 30px; box-shadow: var(--shadow-clay-card);
+    }
+    header h1 { font-size: clamp(1.45rem, 3vw, 1.95rem); font-weight: 900; margin-bottom: 0.35rem; }
+    header p { color: var(--text-secondary); font-size: 0.95rem; font-weight: 600; }
+
+    .card {
+      background: linear-gradient(155deg, #FAF4EA 0%, var(--clay-cream) 56%, var(--clay-cream-deep) 100%);
+      border-radius: 26px; padding: 1.55rem 1.65rem; margin-bottom: 1.5rem; box-shadow: var(--shadow-clay-card);
+    }
+    .card h2 {
+      font-size: 1.24rem; font-weight: 900; margin-bottom: 0.95rem; padding-bottom: 0.55rem;
+      border-bottom: 2px solid var(--border); display: flex; align-items: center; flex-wrap: wrap; gap: 0.55rem;
+    }
+    .badge {
+      font-size: 0.74rem; padding: 0.2rem 0.72rem; border-radius: 9999px; font-weight: 800; color: var(--text-on-color);
+      background: linear-gradient(145deg, var(--clay-terracotta-light), var(--clay-terracotta));
+    }
+    .badge.sage { background: linear-gradient(145deg, var(--clay-sage-light), var(--clay-sage)); }
+    .badge.honey { background: linear-gradient(145deg, var(--clay-honey-light), var(--clay-honey)); }
+    .badge.rose { background: linear-gradient(145deg, #E58C7F, var(--clay-rose)); }
+
+    table {
+      width: 100%; border-collapse: collapse; margin-top: 0.65rem; font-size: 0.92rem;
+      background: #FAF4EA; border-radius: 16px; overflow: hidden; box-shadow: var(--shadow-clay-recessed);
+    }
+    th, td { border: 1px solid var(--border); padding: 0.65rem 0.8rem; text-align: left; vertical-align: top; }
+    th { background: var(--clay-recessed); font-weight: 800; }
+
+    .sub-box {
+      background: var(--clay-recessed); border-left: 5px solid var(--clay-terracotta);
+      padding: 0.9rem 1.1rem; border-radius: 16px; margin: 0.8rem 0; font-size: 0.93rem;
+      box-shadow: var(--shadow-clay-recessed);
+    }
+    .sub-box.sage { border-left-color: var(--clay-sage); background: #EEF3E4; }
+    .sub-box.rose { border-left-color: var(--clay-rose); background: #F8E5E1; }
+    .sub-box.honey { border-left-color: var(--clay-honey); background: #F9ECDA; }
+
+    ul { padding-left: 1.3rem; }
+    li { margin-bottom: 0.45rem; }
+    code {
+      background: var(--clay-recessed); color: var(--clay-terracotta-deep);
+      padding: 0.1rem 0.45rem; border-radius: 7px; font-family: var(--font-mono); font-size: 0.88em; font-weight: 600;
+    }
+    .ok { color: var(--clay-sage-deep); font-weight: 800; }
+    .trap { color: var(--clay-rose-deep); font-weight: 800; }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; margin-top: 0.75rem; }
+
+    @page { size: A4; margin: 12mm; }
+    @media print {
+      body { background: #ffffff !important; color: #111827 !important; padding: 0 !important; font-size: 10pt; }
+      .scenic-backdrop, .top-bar { display: none !important; }
+      header, .card { background: #ffffff !important; box-shadow: none !important; border: 1px solid #cbd5e1 !important; border-radius: 8px !important; break-inside: avoid; }
+      .sub-box { background: #f8fafc !important; box-shadow: none !important; }
+      th { background: #e2e8f0 !important; }
+      .badge, code { background: #f1f5f9 !important; color: #111827 !important; box-shadow: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="scenic-backdrop" aria-hidden="true">
+    <div class="scenic-sun"></div>
+    <div class="scenic-dune dune-far"></div>
+    <div class="scenic-dune dune-mid"></div>
+    <div class="scenic-dune dune-near"></div>
+    <svg class="scenic-leaves leaves-top-left" viewBox="0 0 220 220" fill="none">
+      <ellipse cx="42" cy="54" rx="46" ry="22" transform="rotate(-38 42 54)" fill="#A3B086" opacity="0.82"/>
+      <ellipse cx="96" cy="36" rx="40" ry="18" transform="rotate(-14 96 36)" fill="#B5C099" opacity="0.72"/>
+      <ellipse cx="24" cy="116" rx="44" ry="20" transform="rotate(-62 24 116)" fill="#8C9970" opacity="0.76"/>
+    </svg>
+    <svg class="scenic-leaves leaves-bottom-left" viewBox="0 0 240 240" fill="none">
+      <ellipse cx="38" cy="172" rx="56" ry="24" transform="rotate(-32 38 172)" fill="#97A479" opacity="0.78"/>
+      <ellipse cx="92" cy="204" rx="48" ry="20" transform="rotate(-12 92 204)" fill="#AEBA92" opacity="0.7"/>
+    </svg>
+  </div>
+
+<div class="container">
+  <div class="top-bar">
+    <a href="index.html" class="pill-btn">🏠 กลับหน้า Home</a>
+    <div style="display:flex; gap:0.6rem; flex-wrap:wrap;">
+      <a href="quiz.html" class="pill-btn">📝 ไปทำแบบทดสอบ 40 ข้อ</a>
+      <button type="button" class="pill-btn primary" onclick="window.print()">🖨️ พิมพ์ / บันทึก PDF</button>
+    </div>
+  </div>
+
+  <header>
+    <h1>Extra English Unit 2 — คู่มือสรุปเนื้อหาฉบับสมบูรณ์</h1>
+    <p>Word Families • A number of vs. The number of • Main Idea (MI) vs. Supporting Detail (SD) • because / so / therefore</p>
+  </header>
+
+  <!-- SECTION 1: VOCABULARY & WORD FAMILIES -->
+  <section class="card">
+    <h2>1. Vocabulary List &amp; Word Families <span class="badge">ออกสอบเลือกชนิดคำ</span></h2>
+    <p>จำหน้าที่ของคำ (<strong>v.</strong> กริยา / <strong>n.</strong> คำนาม / <strong>adj.</strong> คำคุณศัพท์) เพื่อเลือกเติมลงในตำแหน่งของประโยคให้ถูกต้อง:</p>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 24%;">คำศัพท์ &amp; ชนิดคำ</th>
+          <th style="width: 24%;">ความหมาย</th>
+          <th>ตัวอย่างประโยค &amp; จุดสังเกต</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>complain</strong> (v.)<br><strong>complaint</strong> (n.)</td>
+          <td>ร้องเรียน, บ่น<br>คำร้องเรียน, คำบ่น</td>
+          <td>• Customers <strong>complained</strong> about the poor service. <em>(หลังประธาน = กริยา)</em><br>• The hotel received several <strong>complaints</strong>. <em>(หลัง several / a lot of / my = คำนาม)</em></td>
+        </tr>
+        <tr>
+          <td><strong>compete</strong> (v.)<br><strong>competition</strong> (n.)<br><strong>competitor</strong> (n.)<br><strong>competitive</strong> (adj.)</td>
+          <td>แข่งขัน<br>การแข่งขัน, การประกวด<br>ผู้เข้าแข่งขัน, คู่แข่ง<br>ที่มีการแข่งขันสูง / ชอบแข่งขัน</td>
+          <td>• Our team <strong>competed</strong> against five schools. <em>(กริยา + against / in)</em><br>• Serena joined a singing <strong>competition</strong>. <em>(การแข่งขัน)</em><br>• Each <strong>competitor</strong> must follow the rules. <em>(คนแข่ง)</em><br>• Some students are highly <strong>competitive</strong>. <em>(หลัง is/are/very/highly = adj.)</em></td>
+        </tr>
+        <tr>
+          <td><strong>compare</strong> (v.)<br><strong>comparison</strong> (n.)</td>
+          <td>เปรียบเทียบ<br>การเปรียบเทียบ</td>
+          <td>• You should <strong>compare</strong> prices before buying. <em>(หลัง should / to = V.1)</em><br>• It is difficult to make a <strong>comparison</strong>. <em>(หลัง a / In ... with = คำนาม)</em></td>
+        </tr>
+        <tr>
+          <td><strong>include</strong> (v.)<br><strong>inclusive</strong> (adj.)</td>
+          <td>รวมถึง, ประกอบด้วย<br>ที่ครอบคลุมทุกคน ไม่แบ่งแยก</td>
+          <td>• The tour price <strong>includes</strong> breakfast. <em>(กริยา)</em><br>• Our class is <strong>inclusive</strong>: everyone feels welcome. <em>(adj. ขยายนาม / หลัง is)</em></td>
+        </tr>
+        <tr>
+          <td><strong>average</strong> (n. / adj.)</td>
+          <td>ค่าเฉลี่ย / โดยเฉลี่ย</td>
+          <td>• The <strong>average</strong> of 60, 70, and 80 is 70.<br>• The <strong>average</strong> temperature is 28°C.</td>
+        </tr>
+        <tr>
+          <td><strong>leisure activities</strong><br><strong>many + rules</strong></td>
+          <td>กิจกรรมยามว่าง<br>กฎหลายข้อ (พหูพจน์)</td>
+          <td>• Engage in leisure <strong>activities</strong> <em>(ไม่ใช่ actions)</em><br>• There are many important <strong>rules</strong> <em>(หลัง many ต้องเติม -s)</em></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- SECTION 2: A NUMBER OF VS THE NUMBER OF -->
+  <section class="card">
+    <h2>2. Grammar สำคัญ: <code>A number of</code> vs. <code>The number of</code> <span class="badge sage">ออกสอบบ่อยมาก</span></h2>
+    <div class="grid-2">
+      <div class="sub-box sage">
+        <strong>A number of = จำนวนหนึ่ง / หลาย (= many / a lot of)</strong><br>
+        โครงสร้าง: <code>A number of + คำนามพหูพจน์ + กริยาพหูพจน์ (are / have / V.1)</code>
+        <ul style="margin-top:0.5rem;">
+          <li><strong>A number of</strong> students <strong>are</strong> absent today.</li>
+          <li><strong>A number of</strong> tourists <strong>visit</strong> the Grand Palace every year.</li>
+        </ul>
+      </div>
+      <div class="sub-box honey">
+        <strong>The number of = จำนวนของ... (เน้นตัวเลขทั้งหมด)</strong><br>
+        โครงสร้าง: <code>The number of + คำนามพหูพจน์ + กริยาเอกพจน์ (is / has / V.s)</code>
+        <ul style="margin-top:0.5rem;">
+          <li><strong>The number of</strong> students <strong>is</strong> increasing.</li>
+          <li><strong>The number of</strong> people using public transport <strong>has</strong> increased.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sub-box">
+      💡 <strong>สูตรจำไว:</strong> <strong>A</strong> = หลายคน → ใช้ <strong>are</strong> | <strong>The</strong> = ตัวเลข (1 ค่า) → ใช้ <strong>is</strong>
+    </div>
+  </section>
+
+  <!-- SECTION 3: MI VS SD -->
+  <section class="card">
+    <h2>3. การแยก <code>MI</code> (Main Idea) vs. <code>SD</code> (Supporting Detail) <span class="badge honey">อ่านจับใจความ</span></h2>
+    <div class="grid-2">
+      <div class="sub-box sage">
+        <strong>MI = Main Idea (ใจความสำคัญหลัก)</strong>
+        <ul>
+          <li>เป็นประโยคที่<strong>กว้าง ครอบคลุม</strong>เนื้อหาทั้งหมดของชุดประโยคหรือย่อหน้า</li>
+          <li>ทำหน้าที่เหมือน "ร่มใหญ่" ที่ประโยคอื่นมาช่วยอธิบาย</li>
+          <li><em>ตัวอย่าง:</em> <strong>Colors have different meanings in different countries.</strong> (MI)</li>
+        </ul>
+      </div>
+      <div class="sub-box">
+        <strong>SD = Supporting Detail (รายละเอียดสนับสนุน)</strong>
+        <ul>
+          <li>เป็นประโยคที่<strong>เจาะจง</strong> ยกตัวอย่าง ให้เหตุผล หรือขยายความ MI</li>
+          <li>มักมีคำใบ้ เช่น <code>For example</code>, <code>Also</code>, <code>In contrast</code>, <code>Compared with</code> หรือระบุชื่อเฉพาะ/ตัวเลข</li>
+          <li><em>ตัวอย่าง:</em> <strong>For example, in the US white means goodness, but in China it means death.</strong> (SD)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: BECAUSE / SO / THEREFORE -->
+  <section class="card">
+    <h2>4. การเชื่อมเหตุและผลด้วย <code>because</code> / <code>so</code> / <code>therefore</code> <span class="badge rose">จุดหลอกสำคัญ</span></h2>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 18%;">คำเชื่อม</th>
+          <th style="width: 34%;">โครงสร้างและเครื่องหมายวรรคตอน</th>
+          <th>ตัวอย่างประโยค</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>because</code><br><small>เพราะว่า (+ สาเหตุ)</small></td>
+          <td>1) ผล + <code>because</code> + สาเหตุ. <em>(ไม่มี ,)</em><br>2) <code>Because</code> + สาเหตุ<strong>,</strong> ผล. <em>(มี , คั่นกลาง)</em></td>
+          <td>• Nora likes to travel <strong>because</strong> she likes to discover new places.<br>• <strong>Because</strong> Nora likes to discover new places<strong>,</strong> she likes to travel.</td>
+        </tr>
+        <tr>
+          <td><code>so</code><br><small>ดังนั้น (+ ผล)</small></td>
+          <td>สาเหตุ<strong>,</strong> <code>so</code> + ผล. <em>(มีโครงสร้างเดียว!)</em></td>
+          <td>• Nora likes to discover new places<strong>, so</strong> she likes to travel.</td>
+        </tr>
+        <tr>
+          <td><code>therefore</code><br><small>ดังนั้น (+ ผล)</small></td>
+          <td>1) สาเหตุ<strong>;</strong> <code>therefore</code><strong>,</strong> ผล. <em>(1 ประโยค)</em><br>2) สาเหตุ<strong>.</strong> <code>Therefore</code><strong>,</strong> ผล. <em>(2 ประโยค)</em></td>
+          <td>• The watch was expensive<strong>; therefore,</strong> I decided not to buy it.<br>• The watch was expensive<strong>. Therefore,</strong> I decided not to buy it.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="sub-box rose">
+      <strong>⚠️ 3 ข้อควรระวังที่ออกสอบจริง (ห้ามพลาดเด็ดขาด!):</strong>
+      <ol style="padding-left:1.3rem; margin-top:0.35rem;">
+        <li><strong>ห้ามใช้ <code>because</code> และ <code>so</code> คู่กันเด็ดขาด!</strong><br>
+          <span class="trap">✗</span> Because we only had a week, <s>so</s> there was not much time.<br>
+          <span class="ok">✓</span> Because we only had a week, <strong>(Ø ไม่ต้องเติมคำ)</strong> there was not much time.
+        </li>
+        <li><strong>ระวังโจทย์สลับเหตุ-ผล:</strong> บางข้อโจทย์ให้ <em>ผลขึ้นก่อนแล้วค่อยบอกเหตุ</em> แต่บังคับเชื่อมด้วย <code>so</code> หรือ <code>therefore</code> → ต้อง<strong>สลับเอาสาเหตุมาไว้ข้างหน้าก่อนเสมอ!</strong></li>
+        <li><strong>การแทนคำนามด้วย Pronoun (สรรพนาม):</strong> เมื่อย้ายประโยค ให้คำนามเต็มอยู่ข้างหน้า และแทนคำซ้ำในส่วนหลังด้วย <code>he / she / it / they / them</code><br>
+          <em>เช่น:</em> Because <strong>online opinions about places</strong> are usually honest, I like reading <strong>them</strong>.
+        </li>
+      </ol>
+    </div>
+  </section>
+</div>
+</body>
+</html>
